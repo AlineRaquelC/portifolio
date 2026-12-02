@@ -1,75 +1,49 @@
-# React + TypeScript + Vite
+# Portfólio acadêmico de Aline Raquel Camargo de Oliveira
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfólio de Desenvolvimento de Software Multiplataforma (DSM) na FATEC, atualizado até o 4º semestre de 2026. O site apresenta a trajetória nos projetos integradores, a atuação em equipes e as competências desenvolvidas nas disciplinas.
 
-Currently, two official plugins are available:
+## Stack e estrutura
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A aplicação usa React, TypeScript e Vite, com CSS responsivo e ESLint.
 
-## React Compiler
+- `src/App.tsx` reúne as seções, projetos e atividades acadêmicas.
+- `src/App.css` define os estilos e layouts do portfólio.
+- `src/index.css` reúne os estilos globais.
+- `src/assets/` e `public/` contêm os recursos visuais.
+- `index.html` define o idioma e os metadados da página.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Executar localmente
 
-Note: This will impact Vite dev & build performances.
+Use Node.js 24 e npm. Na raiz do repositório, execute:
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm ci
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Abra a URL local exibida pelo Vite.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Projetos integradores
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+| Semestre | Projeto |
+| --- | --- |
+| 1º | [DevsAcademy — Scrum](https://github.com/DevsScrumAcademy/1-DSM---DevsAcademy) |
+| 2º | [BD Limnológico — ErrorSquad](https://github.com/ErrorSquad-ABP/ABP2-BDLimnologico) |
+| 3º | [Chronos — Apontamento de Horas](https://github.com/Team-Chronos/API-DSM-3SEMESTRE-2026) |
+| 4º · 2026 | [Vulture — Sistema de Monitoramento Meteorológico](https://github.com/Vulture-API/API-DSM-4SEMESTRE-2026) |
+
+A seção de disciplinas reúne [Gestor Diário](https://github.com/AlineRaquelC/gestor-diario), exercícios de IoT com Arduino, atividades de UX/IHC e estudos de GraphQL.
+
+## Build e deploy
+
+```bash
+npm run lint
+npm run build
+npm run preview
 ```
+
+O build estático fica em `dist/`. Na Vercel, use o projeto existente ligado a este repositório, com preset Vite, comando de build `npm run build` e diretório de saída `dist`. Após o merge na `main`, confira no painel do projeto o deploy de produção associado ao commit e abra o domínio para verificar o conteúdo publicado.
+
+## Autoria
+
+Aline Raquel Camargo de Oliveira. [GitHub](https://github.com/AlineRaquelC) · [LinkedIn](https://www.linkedin.com/in/aline-oliveira-60ab6265/).
