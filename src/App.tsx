@@ -95,16 +95,6 @@ const projects = [
   },
 ];
 
-const certificates = [
-  {
-    title: "CPSA-F - Certified Professional for Software Architecture Foundation",
-    institution: "iSAQB",
-    year: "2026",
-    note: "Estudos em fundamentos de arquitetura de software, documentação, qualidade e comunicação técnica. Prova originalmente agendada para 22 de junho de 2026.",
-  },
-
-];
-
 const events = [
   "Semanas de tecnologia e atividades promovidas pela FATEC",
   "Workshops, palestras e estudos complementares em desenvolvimento web",
@@ -381,29 +371,13 @@ function Portfolio() {
           </div>
         </section>
 
-        <section className="content-section two-columns">
-          <div id="certificados">
-            <SectionHeader eyebrow="Certificados" title="Cursos e certificações" />
-            <div className="compact-list">
-              {certificates.map((certificate) => (
-                <article key={certificate.title}>
-                  <span>{certificate.year}</span>
-                  <h3>{certificate.title}</h3>
-                  <p>{certificate.institution}</p>
-                  <small>{certificate.note}</small>
-                </article>
-              ))}
-            </div>
-          </div>
-
-          <div id="eventos">
-            <SectionHeader eyebrow="Eventos" title="Atividades extracurriculares" />
-            <ul className="event-list">
-              {events.map((event) => (
-                <li key={event}>{event}</li>
-              ))}
-            </ul>
-          </div>
+        <section className="content-section" id="eventos">
+          <SectionHeader eyebrow="Eventos" title="Atividades extracurriculares" />
+          <ul className="event-list">
+            {events.map((event) => (
+              <li key={event}>{event}</li>
+            ))}
+          </ul>
         </section>
 
         <section className="contact-section" id="contato">

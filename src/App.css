@@ -63,8 +63,7 @@ main {
 
 .kicker,
 .section-header span,
-.timeline article > span,
-.compact-list article > span {
+.timeline article > span {
   color: #a78bfa;
   font-size: 0.78rem;
   font-weight: 800;
@@ -150,15 +149,13 @@ main {
 .hero-card strong,
 .project-card h3,
 .timeline h3,
-.about-grid h3,
-.compact-list h3 {
+.about-grid h3 {
   color: #ffffff;
 }
 
 .hero-card span,
 .timeline p,
 .about-grid p,
-.compact-list p,
 .event-list,
 .project-card p,
 .project-card dd {
@@ -192,16 +189,14 @@ main {
 }
 
 .about-grid,
-.skills-layout,
-.two-columns {
+.skills-layout {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
 }
 
 .about-grid article,
-.skill-panel,
-.compact-list article {
+.skill-panel {
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.045);
@@ -209,8 +204,7 @@ main {
 }
 
 .about-grid h3,
-.skill-panel h3,
-.compact-list h3 {
+.skill-panel h3 {
   margin: 0 0 12px;
 }
 
@@ -349,17 +343,6 @@ main {
   background: rgba(255, 255, 255, 0.025);
 }
 
-.compact-list {
-  display: grid;
-  gap: 14px;
-}
-
-.compact-list small {
-  display: block;
-  margin-top: 10px;
-  color: #b9b0c9;
-}
-
 .event-list {
   display: grid;
   gap: 12px;
@@ -408,8 +391,7 @@ footer {
   .hero-section,
   .split-section,
   .about-grid,
-  .skills-layout,
-  .two-columns {
+  .skills-layout {
     grid-template-columns: 1fr;
   }
 
